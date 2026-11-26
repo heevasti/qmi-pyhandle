@@ -366,7 +366,7 @@ class DBHandleClient(HandleClient):
         LOGGER.debug("generate_and_register_handle...")
 
         handle = self.generate_PID_name(prefix)
-        handle = self.register_handle(handle, location, overwrite=True, **extratypes)
+        self.register_handle(handle, location, overwrite=True, **extratypes)
 
         return handle
 
